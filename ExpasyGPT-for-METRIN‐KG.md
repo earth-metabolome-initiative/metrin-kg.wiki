@@ -30,4 +30,4 @@ Clicking on "Run or edit this query" will lead you to [METRIN-KG's SPARQL user-i
 
 
 
-See more for saving a query as an example here <link>.
+See more for saving a query as an example [here](https://github.com/digital-botanical-gardens-initiative/emi-trydb-globi-kg/wiki/Contribute-queries-to-METRIN%E2%80%90KG).
