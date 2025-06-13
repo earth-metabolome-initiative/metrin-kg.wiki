@@ -8,7 +8,7 @@ _1) How do I query METRIN-KG?_
 
 Have a look at the examples provided at [METRIN-KG's SPARQL user-interface](https://qlever.earthmetabolome.org/trydb_globi). 
 
-Also, see <tutorial for expasyGPT>
+Also, see this [tutorial for using ExpasyGPT for METRIN-KG](https://github.com/digital-botanical-gardens-initiative/emi-trydb-globi-kg/wiki/ExpasyGPT-for-METRIN%E2%80%90KG)
 
 
 _2) How do I save a query as an example at METRIN-KG's SPARQL user-interface?_
