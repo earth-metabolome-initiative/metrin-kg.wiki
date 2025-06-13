@@ -11,12 +11,12 @@ Have a look at the examples provided at [METRIN-KG's SPARQL user-interface](http
 Also, see this [tutorial for using ExpasyGPT for METRIN-KG](https://github.com/digital-botanical-gardens-initiative/emi-trydb-globi-kg/wiki/ExpasyGPT-for-METRIN%E2%80%90KG)
 
 
-_2) How do I save a query as an example at METRIN-KG's SPARQL user-interface?_
+_2) How do I contribute queries to METRIN-KG?_
 
-See tutorial <tutorial for sparql-editor>
+See the [tutorial for contributing queries](https://github.com/digital-botanical-gardens-initiative/emi-trydb-globi-kg/wiki/Contribute-queries-to-METRIN%E2%80%90KG)
 
 
 _3) How do I support METRIN-KG?_
 
-Submit [an issue](https://github.com/digital-botanical-gardens-initiative/emi-trydb-globi-kg/issues) and suggest what is it that can be improved. You can also contribute queries by suggesting an issue.
+Submit [an issue](https://github.com/digital-botanical-gardens-initiative/emi-trydb-globi-kg/issues) and suggest what is it that can be improved. You can also contribute queries by suggesting an issue here.
 
