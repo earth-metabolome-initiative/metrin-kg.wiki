@@ -1,8 +1,8 @@
 You can contribute queries to METRIN-KG by..
 
-**a) Suggesting a query in the [github issues](https://github.com/digital-botanical-gardens-initiative/emi-trydb-globi-kg/issues).**
+**a) Suggesting a query in the [github issues](https://github.com/earth-metabolome-initiative/metrin-kg/issues).**
 
-Once we receive your query, we will review it, correct if required and incorporate it in the examples of [METRIN-KG's SPARQL user-interface](https://qlever.earthmetabolome.org/trydb_globi).
+Once we receive your query, we will review it, correct if required and incorporate it in the examples of [METRIN-KG's SPARQL user-interface](https://qlever.earthmetabolome.org/metrin-kg).
 
 
 
@@ -19,7 +19,7 @@ A window will open, where you can type the description of the query and the name
  
 Once you click, it will lead you to the login page of [sparql-examples](https://github.com/sib-swiss/sparql-examples) github repository. You can fork the repository and add your query as an issue.
 
-Once we receive your issue, we will review the query and correct it if required. Once the review and corrections are complete, the query will be availablereflect onat both SPARQL query UIsendpoints : https://qlever.earthmetabolome.org/trydb_globi and https://sib-swiss.github.io/sparql-editor/emi. 
+Once we receive your issue, we will review the query and correct it if required. Once the review and corrections are complete, the query will be available at both SPARQL query UIs : https://qlever.earthmetabolome.org/metrin-kg and https://sib-swiss.github.io/sparql-editor/emi. 
 
 
 
