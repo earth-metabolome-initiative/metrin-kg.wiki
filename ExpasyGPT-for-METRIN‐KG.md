@@ -1,9 +1,9 @@
 **Build queries for METRIN-KG using ExpasyGPT**
 
-All example queries are considered by the [ExpasyGPT](https://www.expasy.org/chat), an AI- driven tool to that allows for querying knowledge graphs in natural language. This tool facilitates querying METRIN-KG in plain English. In other words, ExpasyGPT aids in constructing SPARQL queries in response to your text-format questions. Following are the steps you can follow to interact with ExpasyGPT and retrieve your queries:
+All example queries are considered by [ExpasyGPT](https://www.expasy.org/chat), an AI- driven tool that allows for querying knowledge graphs in natural language. This tool facilitates querying METRIN-KG in plain English. In other words, ExpasyGPT aids in constructing SPARQL queries in response to your text-format questions. Following are the steps you can follow to interact with ExpasyGPT and retrieve your queries:
 
 
-a) Visit the [ExpasyGPT page](https://www.expasy.org/chat) and your query in their chatbox. For example, here we have retrieved results for "List all interactions and metabolites of Tomatoes. Give separate queries for interactions and metabolites."
+a) Visit the [ExpasyGPT page](https://www.expasy.org/chat) and type your text-format query in its chatbox. For example, here we have retrieved results for "List all interactions and metabolites of Tomatoes. Give separate queries for interactions and metabolites."
 
 ![Screenshot from 2025-06-12 15-14-54](https://github.com/user-attachments/assets/a2ba5b34-97f5-490a-8ad6-3c093f569d99)
 
