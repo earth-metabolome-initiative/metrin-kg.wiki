@@ -17,7 +17,7 @@ A window will open, where you can type the description of the query and the name
 
 ![Screenshot from 2025-06-13 08-26-50](https://github.com/user-attachments/assets/35d5181b-f439-49bf-82dc-04464d8de3f7)
  
-Once you click, it will lead you to the login page of [sparql-examples](https://github.com/sib-swiss/sparql-examples) github repository. You can fork the repository and add your query as an issue.
+Once you click, it will lead you to the login page of github. If you are already logged-in, it will lead to the [sparql-examples](https://github.com/sib-swiss/sparql-examples) github repository. You can fork the repository and add your query as an issue.
 
 Once we receive your issue, we will review the query and correct it if required. Once the review and corrections are complete, the query will be available at both SPARQL query UIs : https://qlever.earthmetabolome.org/metrin-kg and https://sib-swiss.github.io/sparql-editor/emi. 
 
