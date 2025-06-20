@@ -8,7 +8,7 @@ Once we receive your query, we will review it, correct if required and incorpora
 
 **b) Saving query as an example through [sparql-examples](https://github.com/sib-swiss/sparql-examples)**
 
-You can propose to incorporate a query to the SPARQL query UIendpoint for [METRIN-KG provided by the Swiss Institute of Bioinformatics](https://sib-swiss.github.io/sparql-editor/emi). Visit the page, type your query and click on 'Save query as example'
+You can propose to incorporate a query to the SPARQL query endpoint for [METRIN-KG provided by the Swiss Institute of Bioinformatics](https://sib-swiss.github.io/sparql-editor/emi). Visit the page, type your query and click on 'Save query as example'
 
 ![Screenshot from 2025-06-12 15-35-09](https://github.com/user-attachments/assets/a9ba4e77-a791-49a4-bb0f-36ac895815a1)
 
