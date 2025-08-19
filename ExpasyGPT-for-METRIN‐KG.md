@@ -24,7 +24,7 @@ c) You can run the query directly.
 
 ![Screenshot from 2025-06-12 15-22-03](https://github.com/user-attachments/assets/80f85f96-8477-4d68-a80b-3a6adba2c07a)
 
-Clicking on "Run or edit this query" will lead you to [METRIN-KG's SPARQL user-interface provided by the Swiss Institute of Bioinformatics](https://sib-swiss.github.io/sparql-editor/emi)
+Clicking on "Run or edit this query" will lead you to [METRIN-KG's SPARQL user-interface provided by the Swiss Institute of Bioinformatics](https://sib-swiss.github.io/sparql-editor/metrin-kg)
 
 
 
