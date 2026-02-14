@@ -6,7 +6,7 @@ METRIN-KG provides an interface to interactively search for data relating metabo
 
 _1) How do I query METRIN-KG?_
 
-Have a look at the examples provided at [METRIN-KG's SPARQL user-interface](https://kg.earthmetabolome.org/metrin/). 
+Have a look at the examples provided at [METRIN-KG's SPARQL user-interface](https://kg.earthmetabolome.org/metrin/) and [this example on programmatic access](https://github.com/earth-metabolome-initiative/metrin-kg/wiki/How-to-programatically-access-METRIN%E2%80%90KG's-SPARQL-endpoint%3F).
 
 Also, see this [tutorial for using ExpasyGPT for METRIN-KG](https://github.com/earth-metabolome-initiative/metrin-kg/wiki/ExpasyGPT-for-METRIN%E2%80%90KG)
 
