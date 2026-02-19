@@ -1,7 +1,7 @@
 METRIN-KG's SPARQL endpoint can be accessed programatically:
 
 ```bash
-curl -L --post302 -s https://kg.earthmetabolome.org/metrin/api \
+curl -L --post302 https://kg.earthmetabolome.org/metrin/api \
      -H "Accept: application/sparql-results+json" \
      -H "Content-type: application/sparql-query" \
      --data "PREFIX emi: <https://w3id.org/emi#>
